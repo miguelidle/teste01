@@ -1,0 +1,1 @@
+-- desativado: o servidor ativo agora e o Emergency.server.lua
